@@ -109,3 +109,7 @@ coverage/
 
 # Test files
 test/.test_coverage.dart
+
+# Documentation files (keep only README.md)
+*.md
+!README.md
